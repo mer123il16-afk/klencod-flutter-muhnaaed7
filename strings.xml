@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">HIND</string>
+    <string name="accessibility_service_name">HIND - التحكم المساعد</string>
+    <string name="accessibility_service_description">تتيح هذه الخدمة لـ HIND العثور على حقول الإدخال الظاهرة وكتابة نص يوافق عليه المستخدم داخل التطبيق المفتوح. لا ترسل الرسائل ولا تضغط الأزرار تلقائياً.</string>
+</resources>
